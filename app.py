@@ -5,7 +5,7 @@ from PIL import Image
 # == 1. KONFIGURASI API GEMINI ==
 # Ganti teks di bawah dengan API Key yang Anda dapatkan tadi
 GENAI_API_KEY = st.secrets["GEMINI_API_KEY"]
-"
+
 genai.configure(api_key=GENAI_API_KEY)
 
 # == 2. PENGATURAN TAMPILAN APLIKASI ==
